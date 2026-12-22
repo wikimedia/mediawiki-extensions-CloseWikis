@@ -1,0 +1,37 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"closewikis-desc": "وکی فارم وچ وکی سائٹاں بند کرݨ دی اجازت ݙیندی ہے",
+	"closewikis-page": "وکی بند کرو",
+	"closewikis-page-close": "وکی بند کرو",
+	"closewikis-page-close-wiki": "وکی:",
+	"closewikis-page-close-dreason": "وجہ (ݙکھائی):",
+	"closewikis-page-close-reason": "وجہ (لاگ تھئی):",
+	"closewikis-page-close-submit": "بند کرو",
+	"closewikis-page-close-success": "وکی بند تھی ڳئی",
+	"closewikis-page-reopen": "وکی ٻہوں کھولو",
+	"closewikis-page-reopen-wiki": "وکی:",
+	"closewikis-page-reopen-reason": "وجہ:",
+	"closewikis-page-reopen-submit": "ٻہوں کھولو",
+	"closewikis-page-reopen-success": "وکی ٻہوں کھل ڳئی",
+	"closewikis-page-err-nowiki": "غلط وکی ݙسی ڳئی",
+	"closewikis-page-err-closed": "وکی پہلے بند ہے",
+	"closewikis-page-err-opened": "وکی بند کائنی",
+	"closewikis-list": "بند وکی لسٹ",
+	"closewikis-list-intro": "ایں لسٹ وچ اوہ وکی ہِن جیڑھے سٹیورڈز بند کیتے۔",
+	"closewikis-list-header-wiki": "وکی",
+	"closewikis-list-header-by": "بند کرݨ آلا",
+	"closewikis-list-header-timestamp": "بند تاریخ",
+	"closewikis-list-header-dispreason": "ݙکھائی وجہ",
+	"closewikis-log": "وکی بند کرݨ لاگ",
+	"closewikis-log-header": "اتھاں سٹیورڈز دے سارے وکی بند کرݨ تے ٻہوں کھولݨ دا لاگ ہے",
+	"closewikis-log-close": "$2 بند کیتا",
+	"closewikis-log-reopen": "$2 ٻہوں کھولیا",
+	"action-editclosedwikis": "بند وکی سودھو",
+	"right-editclosedwikis": "بند وکیاں دی ترمیم کرو",
+	"action-closewikis": "وکی بند کرو",
+	"right-closewikis": "وکیاں بند کرو"
+}
